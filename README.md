@@ -18,10 +18,10 @@ A modern, responsive user management dashboard built with React, Vite, and Zusta
 - **Language**: `TypeScript v5.9.3`
 - **Styling**: Pure CSS (CSS Variables, Flexbox, Grid)
 
-## � Interview Q&A
+## Q&A
 
 ### Why did you choose the state management approach?
-I chose **Zustand** for several reasons: It offers a balance between the simplicity of React Context and the power of Redux. It significantly reduces boilerplate code, has a minimal bundle size, and improves performance by preventing unnecessary re-renders without high-level providers.
+Chosed **Zustand** for several reasons: It offers a balance between the simplicity of React Context and the power of Redux. It significantly reduces boilerplate code, has a minimal bundle size, and improves performance by preventing unnecessary re-renders without high-level providers.
 
 ### How did you structure the components?
 The project follows a modular and scalable structure:
