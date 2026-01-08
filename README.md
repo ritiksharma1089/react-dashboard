@@ -76,7 +76,7 @@ If I had more time, I would implement:
 
 ### Installation
 ```bash
-git clone <repository-link>
+git clone https://github.com/darshanbajgain/react-dashboard.git
 cd react-dashboard
 npm install
 ```
