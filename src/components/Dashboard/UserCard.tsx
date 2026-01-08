@@ -1,15 +1,26 @@
 import React from 'react';
-import type { User as UserType } from '@/types/user';
-import { Mail, Globe, Building } from 'lucide-react';
+import type { User } from '@/types/user';
+import { useNavigate } from 'react-router-dom';
+import Button from '@/components/common/Button';
+import { Mail, Globe, Building, ArrowRight } from 'lucide-react';
 import '@/styles/Dashboard/UserCard.css';
 
 interface UserCardProps {
-    user: UserType;
+    user: User;
+    onClick?: (user: User) => void;
 }
 
-const UserCard: React.FC<UserCardProps> = ({ user }) => {
+const UserCard: React.FC<UserCardProps> = ({ user, onClick }) => {
+    const navigate = useNavigate();
+
+    const handleViewDetails = (e: React.MouseEvent) => {
+        e.stopPropagation();
+        if (onClick) onClick(user);
+        navigate(`/users/${user.id}`);
+    };
+
     return (
-        <div className="user-card">
+        <div className="user-card" onClick={handleViewDetails}>
             <div className="card-header">
                 <div className="user-initials">
                     {user.name.split(' ').map(n => n[0]).join('').slice(0, 2)}
@@ -29,6 +40,17 @@ const UserCard: React.FC<UserCardProps> = ({ user }) => {
                 <div className="info-row">
                     <Globe size={16} className="icon" />
                     <span>{user.website}</span>
+                </div>
+
+                <div className="card-footer">
+                    <Button
+                        variant="primary"
+                        onClick={handleViewDetails}
+                        rightIcon={<ArrowRight size={16} />}
+                        className="full-width"
+                    >
+                        View Details
+                    </Button>
                 </div>
             </div>
         </div>
