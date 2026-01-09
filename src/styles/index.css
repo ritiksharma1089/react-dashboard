@@ -12,11 +12,26 @@
   --transition-speed: 0.3s;
 }
 
+
+[theme='dark'] {
+  --bg-color: rgb(22, 21, 21);
+  --card-bg: black;
+  --text-primary: white;
+  --text-secondary: #b3c0d3;
+  --border-color: #0d1727;
+}
+
+
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
+
+
+
+
 
 body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
